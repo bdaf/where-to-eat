@@ -1,0 +1,21 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  lon: 9.99
+  lat: 9.99
+  street: MyString
+  house_number: MyString
+  postcode: MyString
+  city: MyString
+  opening_hours: MyString
+  name: MyString
+
+two:
+  lon: 9.99
+  lat: 9.99
+  street: MyString
+  house_number: MyString
+  postcode: MyString
+  city: MyString
+  opening_hours: MyString
+  name: MyString
