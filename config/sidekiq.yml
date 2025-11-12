@@ -1,0 +1,7 @@
+# config/sidekiq.yml
+
+:scheduler:
+  :schedule:
+    restaurant_updater: 
+      every: 1 minute
+      class: RestaurantUpdaterJob
