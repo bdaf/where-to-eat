@@ -3,5 +3,5 @@
 :scheduler:
   :schedule:
     restaurant_updater: 
-      every: 1 minute
+      every: 30 minutes
       class: RestaurantUpdaterJob

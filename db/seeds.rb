@@ -7,3 +7,14 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+
+Cuisine.create(name: :pizza)
+Cuisine.create(name: :kebab)
+Cuisine.create(name: :regional)
+Cuisine.create(name: :polish)
+Cuisine.create(name: :burger)
+Cuisine.create(name: :italian)
+Cuisine.create(name: :sushi)
+Cuisine.create(name: :chicken)
+Cuisine.create(name: :international)
+Cuisine.create(name: :american)

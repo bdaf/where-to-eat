@@ -35,7 +35,7 @@ ActiveRecord::Schema[8.1].define(version: 2025_11_11_165905) do
     t.string "house_number"
     t.decimal "lat", null: false
     t.decimal "lon", null: false
-    t.string "name", null: false
+    t.string "name"
     t.string "opening_hours"
     t.string "postcode"
     t.string "street"

@@ -8,8 +8,7 @@ class CreateRestaurants < ActiveRecord::Migration[8.1]
       t.string :postcode
       t.string :city
       t.string :opening_hours
-      t.string :name, null: false
-
+      t.string :name
       t.timestamps
     end
   end
