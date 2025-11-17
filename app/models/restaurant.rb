@@ -3,12 +3,11 @@ class Restaurant < ApplicationRecord
   has_many :cuisines, through: :restaurant_cuisine_relations
 
   def address
-    address = ""
+    result = [
+      [ street, house_number ].compact.join(" "),
+      [ postcode, city ].compact.join(" ")
+    ].reject(&:blank?).join(", ")
 
-    address += "#{street} #{house_number}" if city && house_number
-    address += "#{postcode} #{city}" if city && postcode
-
-    address = "Not given" if address.empty?
-    address
+    result.presence || "-"
   end
 end
