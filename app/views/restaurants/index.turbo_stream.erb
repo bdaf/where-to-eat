@@ -1,0 +1,11 @@
+<%= turbo_stream.append :restaurants do %>
+  <%= render @restaurants %>
+<% end %>
+
+<%= turbo_stream.replace :pagination do %>
+  <% if @pagy.next.present? %>
+    <%= turbo_frame_tag :pagination,
+                loading: :lazy,
+        src: restaurants_path(format: :turbo_stream, page: @pagy.next) %>
+  <% end %>
+<% end %>

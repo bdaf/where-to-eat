@@ -8,9 +8,10 @@
   </p>
 </div>
 
-<div id="restaurants" class="p-6 flex flex-col">
-  <% @restaurants.each do |restaurant| %>
-    <%= render restaurant %>
-    <%= link_to "Show this restaurant", restaurant, class: "px-4 py-2 hover:bg-emerald-500 text-center" %>
-  <% end %>
-</div>
+<%= turbo_frame_tag :restaurants do %>
+  <%= render @restaurants %>
+<% end %>
+
+<%= turbo_frame_tag :pagination, 
+  loading: :lazy,
+  src: restaurants_path(format: :turbo_stream, page: @pagy.next) %>

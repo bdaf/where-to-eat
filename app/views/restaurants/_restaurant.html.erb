@@ -1,7 +1,12 @@
 <div
-  class="p-3 bg-emerald-300 grid grid-cols-4 font-mono tracking-tighter"
+  class="
+    hover:bg-emerald-500 p-3 bg-emerald-300 grid grid-cols-5 font-mono
+    tracking-tighter
+  "
   id="<%= dom_id restaurant %>"
 >
+  <div><strong>Id: </strong><%= restaurant.id %></div>
+
   <div><strong>Lon: </strong><%= restaurant.lon %></div>
 
   <div><strong>Lat: </strong><%= restaurant.lat %></div>
