@@ -1,42 +1,12 @@
-<div id="<%= dom_id restaurant %>">
-  <div>
-    <strong>Lon:</strong>
-    <%= restaurant.lon %>
-  </div>
+<div
+  class="p-3 bg-emerald-300 grid grid-cols-4 font-mono tracking-tighter"
+  id="<%= dom_id restaurant %>"
+>
+  <div><strong>Lon: </strong><%= restaurant.lon %></div>
 
-  <div>
-    <strong>Lat:</strong>
-    <%= restaurant.lat %>
-  </div>
+  <div><strong>Lat: </strong><%= restaurant.lat %></div>
 
-  <div>
-    <strong>Street:</strong>
-    <%= restaurant.street %>
-  </div>
+  <div><strong><%= restaurant.name %></strong></div>
 
-  <div>
-    <strong>House number:</strong>
-    <%= restaurant.house_number %>
-  </div>
-
-  <div>
-    <strong>Postcode:</strong>
-    <%= restaurant.postcode %>
-  </div>
-
-  <div>
-    <strong>City:</strong>
-    <%= restaurant.city %>
-  </div>
-
-  <div>
-    <strong>Opening hours:</strong>
-    <%= restaurant.opening_hours %>
-  </div>
-
-  <div>
-    <strong>Name:</strong>
-    <%= restaurant.name %>
-  </div>
-
+  <div><strong><%= restaurant.address %></strong></div>
 </div>

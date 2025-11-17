@@ -1,6 +1,4 @@
 class RestaurantsController < ApplicationController
-  before_action :set_restaurant, only: %i[ show edit update destroy ]
-
   # GET /restaurants or /restaurants.json
   def index
     @restaurants = Restaurant.all
@@ -8,5 +6,8 @@ class RestaurantsController < ApplicationController
 
   # GET /restaurants/1 or /restaurants/1.json
   def show
+    @restaurant = Restaurant.find(params[:id])
+  rescue ActiveRecord::RecordNotFound
+    redirect_to restaurants_path
   end
 end
