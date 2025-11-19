@@ -1,0 +1,2 @@
+class EatingPreference < ApplicationRecord
+end

@@ -10,13 +10,34 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2025_11_11_165905) do
+ActiveRecord::Schema[8.1].define(version: 2025_11_19_134831) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
   create_table "cuisines", force: :cascade do |t|
     t.datetime "created_at", null: false
     t.string "name", null: false
+    t.datetime "updated_at", null: false
+  end
+
+  create_table "eating_preference_cuisine_relations", force: :cascade do |t|
+    t.datetime "created_at", null: false
+    t.bigint "cuisine_id", null: false
+    t.bigint "eating_preference_id", null: false
+    t.datetime "updated_at", null: false
+    t.index ["cuisine_id"], name: "index_eating_preference_cuisine_relations_on_cuisine_id"
+    t.index ["eating_preference_id"], name: "idx_on_eating_preference_id_80dfd70bd1"
+  end
+
+  create_table "eating_preferences", force: :cascade do |t|
+    t.datetime "created_at", null: false
+    t.float "cuisines_imp"
+    t.float "geo_loc_imp"
+    t.decimal "lat"
+    t.decimal "lon"
+    t.string "opening_hours"
+    t.float "opening_hours_imp"
+    t.float "search_dist"
     t.datetime "updated_at", null: false
   end
 
@@ -42,6 +63,8 @@ ActiveRecord::Schema[8.1].define(version: 2025_11_11_165905) do
     t.datetime "updated_at", null: false
   end
 
+  add_foreign_key "eating_preference_cuisine_relations", "cuisines"
+  add_foreign_key "eating_preference_cuisine_relations", "eating_preferences"
   add_foreign_key "restaurant_cuisine_relations", "cuisines"
   add_foreign_key "restaurant_cuisine_relations", "restaurants"
 end
