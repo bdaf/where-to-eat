@@ -26,7 +26,7 @@ class RestaurantUpdater
 
     rescue => e
       if attempts <= max_attempts
-        Rails.logger.warn("Attempt #{attempts} of updating restaurant in #{area} failed, trying again..." )
+        Rails.logger.warn("Attempt #{attempts} of updating restaurant in #{area} failed, trying again...")
         sleep(5 * attempts)
         retry
       else

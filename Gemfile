@@ -74,3 +74,7 @@ gem "sidekiq-scheduler", "~> 6.0"
 gem "httparty", "~> 0.23.2"
 
 gem "pagy", "~> 43.0"
+
+gem "geocoder", "~> 1.8"
+
+gem "openssl", "~> 3.3"

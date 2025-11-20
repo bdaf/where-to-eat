@@ -3,6 +3,6 @@
 :scheduler:
   :schedule:
     restaurant_updater: 
-      every: 1 day
+      in: 1 minute
       class: RestaurantUpdaterJob
       queue: default
