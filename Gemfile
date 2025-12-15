@@ -77,4 +77,4 @@ gem "pagy", "~> 43.0"
 
 gem "geocoder", "~> 1.8"
 
-gem "openssl", "~> 3.3"
+gem "openssl", "~> 4.0"
